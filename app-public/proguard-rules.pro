@@ -1,0 +1,3 @@
+-keep class com.ankush.nearcall.** { *; }
+-keep class org.webrtc.** { *; }
+-dontwarn org.webrtc.**
